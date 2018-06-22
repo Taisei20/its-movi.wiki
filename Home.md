@@ -9,3 +9,4 @@
 - [ペーパープロトタイピングは何が良いのか](https://qiita.com/kentam33/items/bc576c0e9bfbc276037c)
 - [ペーパープロトタイピングのまとめ](https://www.wantedly.com/companies/Supership/post_articles/55150)
 - [Prottの使い方](https://goodpatch.com/blog/how-to-use-prott-basic-func/)
+- [DB設計の手順](https://qiita.com/nishina555/items/a79ece1b54faf7240fac)
