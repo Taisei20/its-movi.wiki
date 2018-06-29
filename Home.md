@@ -14,4 +14,4 @@
 - [DB設計の手順](https://qiita.com/nishina555/items/a79ece1b54faf7240fac)
 
 ### Laravel
-- [ルートパラメーターでどのようにidをコントローラーに渡すのか](https://github.com/Taisei20/its-movi/wiki/%E4%BD%8D%E7%BD%AE%E6%83%85%E5%A0%B1%E3%82%92%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
+- [ルートパラメーターでどのようにidをコントローラーに渡すのか](https://readouble.com/laravel/5.2/ja/routing.html)
