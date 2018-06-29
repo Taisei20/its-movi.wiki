@@ -1,7 +1,6 @@
 # Welcome to the its-movi wiki!
 
-## チーム開発を行う上でツールの使い方や、参考資料等について記載しておきます！
-
+## 作成資料
 - [Markdown記述方法](https://github.com/Taisei20/its-movi/wiki/Markdown%E8%A8%98%E6%B3%95)
 - [githubで競合が起きた！？](https://github.com/Taisei20/its-movi/wiki/%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E3%81%A7%E3%83%9E%E3%83%BC%E3%82%B8%E3%81%97%E3%82%88%E3%81%86%E3%81%A8%E3%81%97%E3%81%A6%E7%AB%B6%E5%90%88%E3%81%8C%E8%B5%B7%E3%81%8D%E3%81%9F%E5%A0%B4%E5%90%88)
 - [位置情報取得方法](https://github.com/Taisei20/its-movi/wiki/%E4%BD%8D%E7%BD%AE%E6%83%85%E5%A0%B1%E3%82%92%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
