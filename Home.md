@@ -6,14 +6,14 @@
 - [位置情報取得方法](https://github.com/Taisei20/its-movi/wiki/%E4%BD%8D%E7%BD%AE%E6%83%85%E5%A0%B1%E3%82%92%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
 
 ## 参考資料
-### 開発準備
+#### 開発準備
 - [ペーパープロトタイピングは何が良いのか](https://qiita.com/kentam33/items/bc576c0e9bfbc276037c)
 - [ペーパープロトタイピングのまとめ](https://www.wantedly.com/companies/Supership/post_articles/55150)
 - [Prottの使い方](https://goodpatch.com/blog/how-to-use-prott-basic-func/)
 - [DB設計の手順](https://qiita.com/nishina555/items/a79ece1b54faf7240fac)
 
-### Laravel
+#### Laravel
 - [ルートパラメーターでどのようにidをコントローラーに渡すのか](https://readouble.com/laravel/5.2/ja/routing.html)
 
-### API
+#### API
 - [Google Maps API Documentation](https://developers.google.com/maps/documentation/)
