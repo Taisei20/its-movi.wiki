@@ -15,3 +15,6 @@
 
 ### Laravel
 - [ルートパラメーターでどのようにidをコントローラーに渡すのか](https://readouble.com/laravel/5.2/ja/routing.html)
+
+### API
+- (Google Maps API)[https://developers.google.com/maps/documentation/]
