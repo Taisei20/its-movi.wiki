@@ -12,6 +12,7 @@
 - [Prottの使い方](https://goodpatch.com/blog/how-to-use-prott-basic-func/)
 - [DB設計の手順](https://qiita.com/nishina555/items/a79ece1b54faf7240fac)
 - [カチンコ音声ファイル](https://on-jin.com/sound/index.php)
+- [音声ファイルの再生](https://syncer.jp/html5-javascript-hello-button)
 
 #### Laravel
 - [ルートパラメーターでどのようにidをコントローラーに渡すのか](https://readouble.com/laravel/5.2/ja/routing.html)
